@@ -1,0 +1,20 @@
+/* Design System Tokens — JJ Patisserie */
+:root {
+  --bg-pink: #ffcdd5;
+  --rose: #e0607e;
+  --rose-hover: #cc4e6c;
+  --brown-blob: #4a1f27;
+  --brown-dark: #2a1618;
+  --cream-card: #fff4ef;
+  --white: #ffffff;
+
+  /* Semantic Aliases */
+  --color-cream: var(--cream-card);
+  --color-soft-white: var(--white);
+  --color-espresso: var(--brown-blob);
+  --color-chocolate: var(--brown-dark);
+  --color-ink: var(--brown-dark);
+
+  --font-script: 'Pacifico', cursive;
+  --font-sans: 'Montserrat', system-ui, -apple-system, sans-serif;
+}
